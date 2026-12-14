@@ -33,6 +33,8 @@ Output
 
 <img width="474" height="519" alt="image" src="https://github.com/user-attachments/assets/71acfc36-d554-49f5-912b-febb016767f9" />
 
+Article by https://www.geeksforgeeks.org/c-sharp/number-guessing-game-in-c-1/
+
 
 <h3 align="center">Technologies</h3>
 
