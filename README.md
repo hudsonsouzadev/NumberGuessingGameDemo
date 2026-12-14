@@ -14,8 +14,11 @@
 
 ## Algorithm
 Step 1: Generate a random number between 1 and 100
+
 Step 2: Initialize attempt counter to 0
+
 Step 3: Start game loop:
+
 Step 4: Display final message
 
 <li>Increment attempt counter</li>
@@ -26,6 +29,7 @@ Step 4: Display final message
 <li>Check if game should end (correct guess or max attempts reached)</li>
 
 Output
+
 <img width="474" height="519" alt="image" src="https://github.com/user-attachments/assets/71acfc36-d554-49f5-912b-febb016767f9" />
 
 
